@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# Local cache & manifests
+.cache/
+
+# Environment variables
+.env
+
+# Data payloads (keep directory, ignore contents)
+data/documents/
+
+# Gradio temp outputs
+/tmp/
